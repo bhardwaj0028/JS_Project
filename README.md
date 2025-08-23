@@ -1,3 +1,6 @@
+
+View Project- https://myntra-project-ashy.vercel.app/
+
 # 🛍️ Myntra Functional Clone
 
 A functional clone of the popular e-commerce platform **Myntra**, built using **HTML, CSS, and JavaScript**.  
